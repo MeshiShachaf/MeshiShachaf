@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Meshi Shachaf 👋
 
-<!--
-**MeshiShachaf/MeshiShachaf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechanical Engineer & M.S. Robotics and Automation Student @ Santa Clara University**
 
-Here are some ideas to get you started:
+I specialize in **robotics integration, mechanical fixture design, hardware-in-the-loop test rigs, and closed-loop control systems**. My background bridges mechanical engineering (SolidWorks, GD&T, DFA/DFM) with embedded software and robotics (ROS, Python, C++, MATLAB/Simulink), with hands-on experience taking hardware from CAD prototype to validated production equipment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Actively exploring **Summer 2027 internships** in robotics, automation, and mechatronics.*
+
+- **Location:** San José / Santa Clara, CA
+- **Education:** M.S. in Robotics and Automation, Santa Clara University *(Expected Dec 2027)* | B.S. Mechanical Engineering, SJSU *(cum laude)*
+- **Connect:** [LinkedIn](https://www.linkedin.com/in/meshi-shachaf-mechanical-engineer/) | [Email](mailto:meshi.shachaf@yahoo.com)
+
+---
+
+### Technical Skills
+
+- **Mechanical & CAD:** SolidWorks, Fusion 360, Multilevel Assemblies, Fixture Design, CNC Machining, Sheet Metal Forming, DFM/DFA, GD&T (ASME Y14.5), FEA
+- **Software & Controls:** ROS, Linux (Ubuntu), Python, C++, Arduino, MATLAB, Simulink, LabVIEW
+- **Hardware & Diagnostics:** Root Cause Analysis, Failure Testing, Cameras & Optical Sensors, Stepper Motors & VFDs, Multimeter Diagnostics, Electrical Wiring
+- **Documentation & Quality:** Electrical Schematics, Multilevel BOMs, SOPs, Work Instructions, Installation Qualification (IQ), ISO 13485 / FDA QMSR
+
+---
+
+### Featured Work & Case Studies
+
+- **Robotic Sensor Test Rigs & Vision Integration (Internship Case Study)** — *High-level architecture overview.* Designed 6 robotic test rigs at Vimaan Robotics and debugged optical sensor throughput in custom ROS environments. *(README case study; no proprietary code).*
+- **Catheter Braiding Machine Retrofit (Internship Case Study)** — *High-level engineering overview.* Rebuilt production machinery at Ancora Heart (increasing fleet capacity), integrated stepper/VFD controls, and authored 30+ QMS & validation documents. *(README case study; no proprietary code).*
+- **Motorized Obstacle-Detecting Walker** — Led a cross-functional team to build a motorized walker with ultrasonic/IR obstacle avoidance, Python motion control, and structural FEA validation.
+- **Ball and Beam Balancer** — Implemented nested PID control loops in C++ on Arduino using Time-of-Flight sensors and micro servos, achieving ±2 cm positioning accuracy.
+- **2-Axis Self-Balancing Robot** — Built a gyroscope motor-actuation control system in MATLAB/Simulink, stabilizing against 10° impacts with a 93% validation pass rate.
